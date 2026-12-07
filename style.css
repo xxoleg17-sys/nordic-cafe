@@ -857,3 +857,19 @@ header {
 .nav-links a:hover {
     color: #d8c9a7;
 }
+h1 {
+    font-size: 48px;
+    letter-spacing: 2px;
+    color: #263f35;
+    font-weight: 800;
+}
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #e8e1d2,
+        #f5f1e8
+    );
+    padding: 90px 20px;
+    border-radius: 0 0 30px 30px;
+}
