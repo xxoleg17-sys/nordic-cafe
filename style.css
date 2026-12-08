@@ -877,3 +877,27 @@ h1 {
 .hero p {
     color: #263f35;
 }
+.hero {
+    background: linear-gradient(135deg, #1f382e, #365746);
+    color: white;
+}
+
+.hero h1,
+.hero p {
+    color: white;
+}
+.hero {
+    padding: 45px 20px;
+    min-height: auto;
+    border-radius: 0 0 20px 20px;
+}
+.hero-image {
+    display: block;
+    width: 90%;
+    max-width: 1100px;
+    height: 350px;
+    object-fit: cover;
+    margin: 25px auto;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
