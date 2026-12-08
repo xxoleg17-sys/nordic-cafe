@@ -873,3 +873,7 @@ h1 {
     padding: 90px 20px;
     border-radius: 0 0 30px 30px;
 }
+.hero h1,
+.hero p {
+    color: #263f35;
+}
